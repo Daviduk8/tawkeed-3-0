@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tawkeed-3-0
+    env: static
+    buildCommand: echo "Build complete"
+    staticPublishPath: .
+    routes:
+      - path: /
+        methods:
+          - GET
+        matchType: prefix
